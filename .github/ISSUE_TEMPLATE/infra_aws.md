@@ -1,5 +1,3 @@
-#### Exemplo 2: `.github/ISSUE_TEMPLATE/infra_aws.md`
-```markdown
 ---
 name: "🏗️ Recurso de Infra (S3/SQS/SNS)"
 about: Solicitação de recursos de infraestrutura via Terraform.
